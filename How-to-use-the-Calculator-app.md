@@ -1,5 +1,5 @@
 # How to use the Calculator app
-Every mobile device has an in-built calculator application. This removes the need to carry an extra device solely for calculating. You can do simple to advance calculations on you mobile app. 
+Every mobile device has an in-built calculator application. This removes the need to carry an extra device solely for calculating. You can do simple to advance calculations on your mobile app. 
 
 ***
 
